@@ -1,0 +1,579 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		AD45B0A32F16BB31007BFD14 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AD45B08D2F16BB30007BFD14 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AD45B0942F16BB30007BFD14;
+			remoteInfo = "Mobile_App_Wirtuś";
+		};
+		AD45B0AD2F16BB31007BFD14 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AD45B08D2F16BB30007BFD14 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AD45B0942F16BB30007BFD14;
+			remoteInfo = "Mobile_App_Wirtuś";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		AD45B0952F16BB30007BFD14 /* Mobile_App_Wirtuś.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Mobile_App_Wirtuś.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD45B0A22F16BB31007BFD14 /* Mobile_App_WirtuśTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Mobile_App_WirtuśTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD45B0AC2F16BB31007BFD14 /* Mobile_App_WirtuśUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Mobile_App_WirtuśUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		AD45B0972F16BB30007BFD14 /* Mobile_App_Wirtuś */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Mobile_App_Wirtuś";
+			sourceTree = "<group>";
+		};
+		AD45B0A52F16BB31007BFD14 /* Mobile_App_WirtuśTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Mobile_App_WirtuśTests";
+			sourceTree = "<group>";
+		};
+		AD45B0AF2F16BB31007BFD14 /* Mobile_App_WirtuśUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Mobile_App_WirtuśUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AD45B0922F16BB30007BFD14 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD45B09F2F16BB31007BFD14 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD45B0A92F16BB31007BFD14 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AD45B08C2F16BB30007BFD14 = {
+			isa = PBXGroup;
+			children = (
+				AD45B0972F16BB30007BFD14 /* Mobile_App_Wirtuś */,
+				AD45B0A52F16BB31007BFD14 /* Mobile_App_WirtuśTests */,
+				AD45B0AF2F16BB31007BFD14 /* Mobile_App_WirtuśUITests */,
+				AD45B0962F16BB30007BFD14 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AD45B0962F16BB30007BFD14 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AD45B0952F16BB30007BFD14 /* Mobile_App_Wirtuś.app */,
+				AD45B0A22F16BB31007BFD14 /* Mobile_App_WirtuśTests.xctest */,
+				AD45B0AC2F16BB31007BFD14 /* Mobile_App_WirtuśUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AD45B0942F16BB30007BFD14 /* Mobile_App_Wirtuś */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AD45B0B62F16BB31007BFD14 /* Build configuration list for PBXNativeTarget "Mobile_App_Wirtuś" */;
+			buildPhases = (
+				AD45B0912F16BB30007BFD14 /* Sources */,
+				AD45B0922F16BB30007BFD14 /* Frameworks */,
+				AD45B0932F16BB30007BFD14 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AD45B0972F16BB30007BFD14 /* Mobile_App_Wirtuś */,
+			);
+			name = "Mobile_App_Wirtuś";
+			packageProductDependencies = (
+			);
+			productName = "Mobile_App_Wirtuś";
+			productReference = AD45B0952F16BB30007BFD14 /* Mobile_App_Wirtuś.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AD45B0A12F16BB31007BFD14 /* Mobile_App_WirtuśTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AD45B0B92F16BB31007BFD14 /* Build configuration list for PBXNativeTarget "Mobile_App_WirtuśTests" */;
+			buildPhases = (
+				AD45B09E2F16BB31007BFD14 /* Sources */,
+				AD45B09F2F16BB31007BFD14 /* Frameworks */,
+				AD45B0A02F16BB31007BFD14 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AD45B0A42F16BB31007BFD14 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AD45B0A52F16BB31007BFD14 /* Mobile_App_WirtuśTests */,
+			);
+			name = "Mobile_App_WirtuśTests";
+			packageProductDependencies = (
+			);
+			productName = "Mobile_App_WirtuśTests";
+			productReference = AD45B0A22F16BB31007BFD14 /* Mobile_App_WirtuśTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AD45B0AB2F16BB31007BFD14 /* Mobile_App_WirtuśUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AD45B0BC2F16BB31007BFD14 /* Build configuration list for PBXNativeTarget "Mobile_App_WirtuśUITests" */;
+			buildPhases = (
+				AD45B0A82F16BB31007BFD14 /* Sources */,
+				AD45B0A92F16BB31007BFD14 /* Frameworks */,
+				AD45B0AA2F16BB31007BFD14 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AD45B0AE2F16BB31007BFD14 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AD45B0AF2F16BB31007BFD14 /* Mobile_App_WirtuśUITests */,
+			);
+			name = "Mobile_App_WirtuśUITests";
+			packageProductDependencies = (
+			);
+			productName = "Mobile_App_WirtuśUITests";
+			productReference = AD45B0AC2F16BB31007BFD14 /* Mobile_App_WirtuśUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AD45B08D2F16BB30007BFD14 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					AD45B0942F16BB30007BFD14 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					AD45B0A12F16BB31007BFD14 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = AD45B0942F16BB30007BFD14;
+					};
+					AD45B0AB2F16BB31007BFD14 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = AD45B0942F16BB30007BFD14;
+					};
+				};
+			};
+			buildConfigurationList = AD45B0902F16BB30007BFD14 /* Build configuration list for PBXProject "Mobile_App_Wirtuś" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AD45B08C2F16BB30007BFD14;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AD45B0962F16BB30007BFD14 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AD45B0942F16BB30007BFD14 /* Mobile_App_Wirtuś */,
+				AD45B0A12F16BB31007BFD14 /* Mobile_App_WirtuśTests */,
+				AD45B0AB2F16BB31007BFD14 /* Mobile_App_WirtuśUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AD45B0932F16BB30007BFD14 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD45B0A02F16BB31007BFD14 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD45B0AA2F16BB31007BFD14 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AD45B0912F16BB30007BFD14 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD45B09E2F16BB31007BFD14 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD45B0A82F16BB31007BFD14 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AD45B0A42F16BB31007BFD14 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AD45B0942F16BB30007BFD14 /* Mobile_App_Wirtuś */;
+			targetProxy = AD45B0A32F16BB31007BFD14 /* PBXContainerItemProxy */;
+		};
+		AD45B0AE2F16BB31007BFD14 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AD45B0942F16BB30007BFD14 /* Mobile_App_Wirtuś */;
+			targetProxy = AD45B0AD2F16BB31007BFD14 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AD45B0B42F16BB31007BFD14 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AD45B0B52F16BB31007BFD14 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AD45B0B72F16BB31007BFD14 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5Y33HHP586;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Mobile-App-Wirtus--Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Szymon.Mobile-App-Wirtus-";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AD45B0B82F16BB31007BFD14 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5Y33HHP586;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Mobile-App-Wirtus--Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Szymon.Mobile-App-Wirtus-";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AD45B0BA2F16BB31007BFD14 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Szymon.Mobile-App-Wirtus-Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Mobile_App_Wirtuś.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Mobile_App_Wirtuś";
+			};
+			name = Debug;
+		};
+		AD45B0BB2F16BB31007BFD14 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Szymon.Mobile-App-Wirtus-Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Mobile_App_Wirtuś.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Mobile_App_Wirtuś";
+			};
+			name = Release;
+		};
+		AD45B0BD2F16BB31007BFD14 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Szymon.Mobile-App-Wirtus-UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Mobile_App_Wirtuś";
+			};
+			name = Debug;
+		};
+		AD45B0BE2F16BB31007BFD14 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Szymon.Mobile-App-Wirtus-UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Mobile_App_Wirtuś";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AD45B0902F16BB30007BFD14 /* Build configuration list for PBXProject "Mobile_App_Wirtuś" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD45B0B42F16BB31007BFD14 /* Debug */,
+				AD45B0B52F16BB31007BFD14 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AD45B0B62F16BB31007BFD14 /* Build configuration list for PBXNativeTarget "Mobile_App_Wirtuś" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD45B0B72F16BB31007BFD14 /* Debug */,
+				AD45B0B82F16BB31007BFD14 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AD45B0B92F16BB31007BFD14 /* Build configuration list for PBXNativeTarget "Mobile_App_WirtuśTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD45B0BA2F16BB31007BFD14 /* Debug */,
+				AD45B0BB2F16BB31007BFD14 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AD45B0BC2F16BB31007BFD14 /* Build configuration list for PBXNativeTarget "Mobile_App_WirtuśUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD45B0BD2F16BB31007BFD14 /* Debug */,
+				AD45B0BE2F16BB31007BFD14 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AD45B08D2F16BB30007BFD14 /* Project object */;
+}
