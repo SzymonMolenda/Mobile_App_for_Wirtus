@@ -7,9 +7,9 @@
 The application consists of a modern, easy-to-use SwiftUI interface with the following main features:
 
 * **🤖 Home Dashboard:** A welcoming interface introducing Wirtuś, the educational assistant robot.
-* **💬 Chat History (Historia Rozmów):** Allows users to browse previous conversations and interactions with the Wirtuś robot. The data is fetched dynamically from an external API.
-* **🗺️ Live Location Tracking (Lokalizacja Wirtusia):** Displays the robot's real-time location on an interactive map. It pings the server to update the coordinates dynamically using Apple's MapKit.
-* **📅 Event Calendar (Kalendarz wydarzeń):** A fully functional event calendar where students can add, view, and delete upcoming academic events. It features two-way synchronization: saving data locally using `UserDefaults` and syncing with a remote server.
+* **💬 Chat History:** Allows users to browse previous conversations and interactions with the Wirtuś robot. The data is fetched dynamically from an external API.
+* **🗺️ Live Location Tracking:** Displays the robot's real-time location on an interactive map. It pings the server to update the coordinates dynamically using Apple's MapKit.
+* **📅 Event Calendar:** A fully functional event calendar where students can add, view, and delete upcoming academic events. It features two-way synchronization: saving data locally using `UserDefaults` and syncing with a remote server.
 
 ## 🛠️ Tech Stack
 
@@ -38,11 +38,6 @@ The app communicates with a backend hosted at `wirtus.ct8.pl` to synchronize dat
 * **Xcode 16** or newer (as targeted by the `.pbxproj`).
 * iOS Deployment Target: **iOS 16.0**
 
-### Installation
-1. Clone the repository to your local machine.
-2. Open the `Mobile_App_Wirtuś.xcodeproj` file in Xcode.
-3. Select your target device or simulator (iPhone/iPad).
-4. Build and run the project (`Cmd + R`).
 
 ## 🎨 Assets & Design
 The app contains custom assets, including:
